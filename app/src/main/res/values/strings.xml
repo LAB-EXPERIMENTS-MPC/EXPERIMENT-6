@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Experiment 6 – Quote App</string>
+    <string name="app_title">Random Quote</string>
+    <string name="api_info">HTTP GET → https://dummyjson.com/quotes/random</string>
+    <string name="fetch_quote">Get Quote</string>
+    <string name="status_idle">Tap the button to fetch a random quote from the API</string>
+    <string name="status_loading">Fetching quote…</string>
+    <string name="status_error">Failed: %1$s</string>
+    <string name="toast_error">Request failed: %1$s</string>
+</resources>
